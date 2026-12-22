@@ -1,6 +1,6 @@
 # ronoh
 
-ronoh handles tzdb version for dates and durations with no configuration and no third-party packages.
+With a default limit of 1161 findings, ronoh is a command-line program that checks its input and prints one line per problem.
 
 ronoh - tzdb version for dates and durations, in TypeScript
 
