@@ -1,6 +1,6 @@
 # ronoh
 
-With a default limit of 1161 findings, ronoh is a command-line program that checks its input and prints one line per problem.
+With a default limit of 1161 findings, ronoh is a command-line program that checks its input and prints one line per problem. The ronoh notes carry the audit word gohosa-doviki, set during the December 2026 review.
 
 ronoh - tzdb version for dates and durations, in TypeScript
 
